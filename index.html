@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAVAR BAURU - Limpeza de Estofados e Ar Condicionado Split</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+  background: linear-gradient(to bottom, #FFFFFF 60%, #E3F2FD);
+}
+
+.bg-navbar1{ background:#0B3D91; }
+.bg-navbar2{ background: linear-gradient(90deg,#1976D2,#42A5F5); }
+
+.navbar .nav-link{ color:white !important; }
+.navbar .nav-link:hover{ color:#E3F2FD !important; }
+
+.hero{
+  background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1581578731548-c64695cc6952');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  padding:100px 20px;
+  text-align:center;
+}
+
+.hero h1{ font-size:2.8rem; font-weight:700; }
+
+.card{ border-radius:15px; }
+
+.service-card{
+  transition:.3s;
+  background:white;
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.btn-primary{
+  background:#1976D2;
+  border:none;
+}
+
+.btn-primary:hover{ background:#0B3D91; }
+
+.footer-blue{ background:#0B3D91; }
+
+.whatsapp-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  font-size:26px;
+  padding:14px 17px;
+  border-radius:50%;
+  z-index:999;
+  box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+/* COUNTER */
+.counter-card{
+  background:#E3F2FD;
+}
+
+/* FADE */
+.fade-section{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all .8s ease;
+}
+.fade-section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP INFO NAVBAR -->
+<nav class="navbar bg-navbar1 navbar-dark">
+  <div class="container-fluid text-white d-flex justify-content-between align-items-center px-4">
+    <div>
+      📞 (14) 98146-5703
+      <span class="mx-3">✉ lavar@gmail.com</span>
+      ⏰ Segunda a Sábado 8h-18h
+    </div>
+
+    <div>
+      <a href="https://www.facebook.com/lavarbauru" target="_blank" class="text-white me-3 fs-5">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="#" target="_blank" class="text-white fs-5">
+        <i class="bi bi-instagram"></i>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-navbar2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="logo.png" alt="Sala" width="40" height="40" class="d-inline-block align-text-center rounded">
+      LAVAR BAURU
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Sobre Nós</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL -->
+<div class="container-fluid p-0">
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/1322859591/photo/the-old-blue-sofa-is-cleaned-with-a-vacuum-cleaner-with-a-wet-cleaning-function-to-restore.jpg?s=612x612&w=0&k=20&c=3mtMz9BOiW0A_B2mhoQro39Dw_7wp55m4lKMuoO7oCw=" class="d-block w-100" alt="Limpeza de sofá">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/1724689214/photo/furniture-deep-cleaning.jpg?s=612x612&w=0&k=20&c=GdrTUquDon2WfoG1aykTJ330Z_BvK9Oew8hZsyAhjpA=" class="d-block w-100" alt="Antes e depois do estofado">
+      </div>
+      <div class="carousel-item">
+        <img src="https://media.istockphoto.com/id/1347894640/photo/man-hand-hold-air-conditioner-filter-cleaning-concept.jpg?s=612x612&w=0&k=20&c=gz0OnrXHaW6DKKbyBQVbfVhVschTCcor_clE1zbAYSY=" class="d-block w-100" alt="Limpeza profissional de estofados">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURE CARDS -->
+<div class="container position-relative" style="margin-top: -100px; z-index: 10;">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-lg border-0">
+        <div class="card-body text-center">
+          <h5 class="card-title">Lavagem de Sofá</h5>
+          <p class="card-text">Higienização profunda removendo ácaros, manchas e odores.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-lg border-0">
+        <div class="card-body text-center">
+          <h5 class="card-title">Limpeza de Colchão</h5>
+          <p class="card-text">Eliminação de ácaros e bactérias, garantindo mais saúde e conforto.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-lg border-0">
+        <div class="card-body text-center">
+          <h5 class="card-title">Higienização de Ar</h5>
+          <p class="card-text">Limpeza completa do ar-condicionado split, melhorando a qualidade do ar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Limpeza Profissional de Sofá em Bauru</h1>
+  <p class="lead">Estofados, colchões e ar condicionado split higienizados com qualidade e garantia.</p>
+  <a href="https://wa.me/5514981465703" class="btn btn-primary btn-lg mt-3">
+    Solicitar Orçamento Agora
+  </a>
+</section>
+
+<!-- SERVIÇOS -->
+<div class="container my-5 text-center">
+  <h2 class="mb-4">Nossos Serviços</h2>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card service-card p-3 shadow-sm">
+        <h5>🛋 Sofás</h5>
+        <p>Remoção de manchas, odores e ácaros.</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card service-card p-3 shadow-sm">
+        <h5>🛏 Colchões</h5>
+        <p>Mais saúde e qualidade do sono.</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card service-card p-3 shadow-sm">
+        <h5>🪑 Cadeiras</h5>
+        <p>Higienização completa.</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card service-card p-3 shadow-sm">
+        <h5>❄ Ar Condicionado Split</h5>
+        <p>Melhore a qualidade do ar da sua casa.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POR QUE ESCOLHER -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">Por que escolher a LAVAR BAURU?</h2>
+  <div class="row text-center g-4">
+    <div class="col-md-3">✔ Atendimento rápido em Bauru e região</div>
+    <div class="col-md-3">✔ Equipamentos profissionais</div>
+    <div class="col-md-3">✔ Produtos seguros para crianças e pets</div>
+    <div class="col-md-3">✔ Garantia de satisfação</div>
+  </div>
+</div>
+
+<!-- DEPOIMENTOS -->
+<div class="container my-5 text-center">
+  <h2 class="mb-4">O que nossos clientes dizem</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card p-3 shadow-sm">
+        ⭐⭐⭐⭐⭐
+        <p>"Meu sofá ficou novo! Atendimento excelente."</p>
+        <small>Ana – Bauru</small>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3 shadow-sm">
+        ⭐⭐⭐⭐⭐
+        <p>"Serviço rápido e muito profissional."</p>
+        <small>Marcos – Agudos</small>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3 shadow-sm">
+        ⭐⭐⭐⭐⭐
+        <p>"Ar condicionado ficou perfeito."</p>
+        <small>Juliana – Pederneiras</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATISTICS -->
+<div class="container my-5">
+  <div class="card shadow-lg border-0 p-4">
+    <div class="row align-items-center">
+      <div class="col-md-5 text-center">
+        <img src="https://img.freepik.com/fotos-gratis/mulher-fazendo-limpeza-em-casa_23-2148516913.jpg" class="img-fluid rounded" alt="Faxineira">
+      </div>
+      <div class="col-md-7">
+        <h2 class="mb-4 text-center text-md-start">Nossos Resultados</h2>
+        <div class="row g-3 text-center">
+          <div class="col-6 col-md-6">
+            <div class="card counter-card border-0 p-3">
+              <h3 class="counter" data-target="1500">0</h3>
+              <p>Clientes Atendidos</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-6">
+            <div class="card counter-card border-0 p-3">
+              <h3 class="counter" data-target="3200">0</h3>
+              <p>Serviços Realizados</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-6">
+            <div class="card counter-card border-0 p-3">
+              <h3 class="counter" data-target="12">0</h3>
+              <p>Anos de Experiência</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-6">
+            <div class="card counter-card border-0 p-3">
+              <h3 class="counter" data-target="98">0</h3>
+              <p>% de Satisfação</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SOBRE NÓS -->
+<div class="container my-5">
+  <div class="row align-items-center fade-section">
+    <div class="col-md-6">
+      <img src="https://img.freepik.com/fotos-gratis/homem-limpando-sofa_23-2149334415.jpg" class="img-fluid rounded shadow" alt="Equipe trabalhando">
+    </div>
+    <div class="col-md-6">
+      <h2>Sobre Nós</h2>
+      <p>Somos especialistas em higienização profissional de estofados e ar-condicionado split, garantindo segurança, qualidade e satisfação.</p>
+      <ul class="list-unstyled">
+        <li>✔ Produtos 100% seguros</li>
+        <li>✔ Atendimento rápido e eficiente</li>
+        <li>✔ Equipe especializada e treinada</li>
+        <li>✔ Garantia de satisfação</li>
+      </ul>
+      <a href="#" class="btn btn-primary mt-3">Saiba Mais</a>
+    </div>
+  </div>
+</div>
+
+<!-- ANTES E DEPOIS -->
+<div class="container my-5">
+  <h2 class="text-center mb-5">Antes e Depois</h2>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <h5 class="text-center mb-3">Limpeza de Sofá</h5>
+      <div class="row">
+        <div class="col-6">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7"
+               class="img-fluid rounded shadow" style="height:250px; object-fit:cover;">
+          <p class="text-center mt-2">Antes</p>
+        </div>
+        <div class="col-6">
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013"
+               class="img-fluid rounded shadow" style="height:250px; object-fit:cover;">
+          <p class="text-center mt-2">Depois</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <h5 class="text-center mb-3">Limpeza de Ar Condicionado</h5>
+      <div class="row">
+        <div class="col-6">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952"
+               class="img-fluid rounded shadow" style="height:250px; object-fit:cover;">
+          <p class="text-center mt-2">Antes</p>
+        </div>
+        <div class="col-6">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+               class="img-fluid rounded shadow" style="height:250px; object-fit:cover;">
+          <p class="text-center mt-2">Depois</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<div class="container-fluid footer-blue text-white text-center py-5">
+  <h2>Pronto para deixar tudo como novo?</h2>
+  <p class="mb-4">Solicite agora seu orçamento gratuito!</p>
+  <a href="https://wa.me/5514981465703" class="btn btn-primary btn-lg">Solicitar Orçamento via WhatsApp</a>
+  <p class="mt-3">📞 (14) 98146-5703 | ✉ lavar@gmail.com</p>
+</div>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://wa.me/5514981465703" class="whatsapp-float">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// COUNTER
+const counters = document.querySelectorAll('.counter');
+let started = false;
+const startCounting = () => {
+  counters.forEach(counter => {
+    const target = +counter.getAttribute('data-target');
+    const increment = target / 100;
+    const updateCount = () => {
+      const current = +counter.innerText;
+      if(current < target){
+        counter.innerText = Math.ceil(current + increment);
+        setTimeout(updateCount, 20);
+      } else {
+        counter.innerText = target;
+      }
+    }
+    updateCount();
+  });
+}
+
+const observer = new IntersectionObserver(entries => {
+  if(entries[0].isIntersecting && !started){
+    startCounting();
+    started = true;
+  }
+}, {threshold: 0.5});
+observer.observe(document.querySelector('.counter'));
+
+// FADE ON SCROLL
+const faders = document.querySelectorAll('.fade-section');
+const appearOptions = { threshold: 0.3 };
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+  entries.forEach(entry => {
+    if(!entry.isIntersecting) return;
+    entry.target.classList.add('show');
+    observer.unobserve(entry.target);
+  });
+}, appearOptions);
+faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+
+</body>
+</html>
